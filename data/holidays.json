@@ -1,18 +1,7 @@
 {
   "_note": "Singapore public holidays as YYYY-MM-DD (local). On these dates the app shows the 'Sun / PH' schedule. Refreshed automatically by scripts/fetch_data.py from the Nager.Date API (https://date.nager.at/) — dates are the observed holiday (a Sunday holiday's in-lieu Monday is included). Lunar/Islamic holidays are the source's best estimate and can occasionally differ by a day from MOM's gazette (https://www.mom.gov.sg/employment-practices/public-holidays); edit this file by hand if you need to override one.",
-  "generated": "2026-12-31T16:56:51Z",
+  "generated": "2027-01-01T17:03:12Z",
   "holidays": [
-    "2026-01-01",
-    "2026-02-17",
-    "2026-02-18",
-    "2026-03-21",
-    "2026-04-03",
-    "2026-05-01",
-    "2026-05-27",
-    "2026-06-01",
-    "2026-08-10",
-    "2026-11-09",
-    "2026-12-25",
     "2027-01-01",
     "2027-02-06",
     "2027-02-08",
@@ -23,6 +12,13 @@
     "2027-05-20",
     "2027-08-09",
     "2027-10-28",
-    "2027-12-25"
+    "2027-12-25",
+    "2028-01-01",
+    "2028-01-26",
+    "2028-01-27",
+    "2028-04-14",
+    "2028-05-01",
+    "2028-08-09",
+    "2028-12-25"
   ]
 }
